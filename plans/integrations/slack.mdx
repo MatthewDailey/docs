@@ -22,6 +22,18 @@ Only team admins can connect the Slack integration.
 
 @mention the Ref bot in any Slack thread to create a plan. The agent reads the full thread, researches your indexed repositories, and produces a structured implementation plan. Within a few seconds the bot replies in the thread with "Starting" and a link to the new plan. When the work is done, it replies again with the answer and the link.
 
+## Choose which agent answers
+
+By default, a mention starts the default agent of the person who sent it, then your team's default, then Pi. Team admins can pick one for everyone in **Settings → Slack**:
+
+- **Answers with**: the agent a mention starts. The menu says who pays for each one, and when members need their own plan or key.
+- **Model level**: the model it starts on. It appears once you pick an agent.
+- **Runs on**: the sandbox image it starts from, either Starter or one of your team's images.
+
+A change applies to the next mention that starts an agent. An agent already working on a plan keeps answering there. To go back, pick **Each person's default**.
+
+The rules agents follow on a Slack mention are on the same page.
+
 ## Follow Up in Threads
 
 @mention the bot again in the same thread and it works out which plan your message is about:
