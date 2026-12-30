@@ -23,16 +23,26 @@ Ref verifies the server before saving it. If the server is unreachable or return
 
 ## Publish a server to your team
 
-Publishing saves your teammates from adding the same server. It shares the server's name and address, never your sign-in.
+Publishing saves your teammates from adding the same server. It shares the server's name and address. You can share your sign-in too.
 
 1. Go to **Settings → MCP** and open the server
 2. Under **Who can use it**, pick **Team**
 
-Teammates see it under **Published to the team**. Their agents get its tools only after they click **Sign in**, or **Use it** if it needs no sign-in. It works on that team's refs only.
-
-You can't publish a server that uses custom headers or your own OAuth client, or whose address contains a login, a `?`, a `#` or a key.
+Teammates see it under **Published to the team**. Their agents get its tools only after they click **Sign in**, or **Use it** if it needs no sign-in or you share yours. Someone who already signed in keeps their own sign-in, and can switch. It works on that team's refs only.
 
 You or a team admin can unpublish it. Teammates' agents lose it, and the sign-ins they made to it are deleted. If you change the server's address, publish it again.
+
+### Share your sign-in
+
+Turn on **Share your sign-in** under **Who can use it**, and teammates' agents use the server as you. Their calls go through Ref, which keeps your sign-in on its own servers.
+
+It starts with **Only tools that read**, which allows only the tools the server marks as read-only. Ref relies on those marks and can't check them, so share only servers you trust. If the server doesn't mark any tools, teammates' agents can't use it until you turn this off, which allows every tool.
+
+**Used by teammates** lists who used it, which tool, and what was refused. It never shows what was asked or answered.
+
+Sharing stops when you turn it off, remove the server, change its address or leave the team.
+
+A server that uses custom headers or your own OAuth client, or whose address contains a login, a `?`, a `#` or a key, can only be published with your sign-in shared. Teammates see its name and host, never the full address.
 
 ## Usage
 
@@ -61,6 +71,6 @@ Use **Configure Integrations** in the connectors menu to jump back to Settings w
 | Auth: OAuth 2.0 with dynamic client registration | ✅ Supported | Tokens refresh automatically. |
 | Attach scope: ref-thread agents | ✅ Supported | |
 | Attach scope: other harnesses (Cursor, Devin, Warp OZ) | ❌ Not supported | Those harnesses manage their own MCP configs today. |
-| Sharing scope: team-shared servers | ✅ Supported | Publish a server's name and address to your team. Each person signs in for themselves. |
+| Sharing scope: team-shared servers | ✅ Supported | Publish a server to your team. Each person signs in for themselves, or you share your sign-in. |
 
 <GetHelp/>
