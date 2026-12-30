@@ -21,6 +21,19 @@ Custom MCP servers let you attach remote MCP tools to ref-thread agents. Connect
 
 Ref verifies the server before saving it. If the server is unreachable or returns an invalid MCP response, Ref rejects the connection and shows an inline error.
 
+## Publish a server to your team
+
+Publishing saves your teammates from adding the same server. It shares the server's name and address, never your sign-in.
+
+1. Go to **Settings → MCP** and open the server
+2. Under **Who can use it**, pick **Team**
+
+Teammates see it under **Published to the team**. Their agents get its tools only after they click **Sign in**, or **Use it** if it needs no sign-in. It works on that team's refs only.
+
+You can't publish a server that uses custom headers or your own OAuth client, or whose address contains a login, a `?`, a `#` or a key.
+
+You or a team admin can unpublish it. Teammates' agents lose it, and the sign-ins they made to it are deleted. If you change the server's address, publish it again.
+
 ## Usage
 
 After you connect a custom MCP server, choose when to attach it to a ref-thread:
@@ -48,6 +61,6 @@ Use **Configure Integrations** in the connectors menu to jump back to Settings w
 | Auth: OAuth 2.0 with dynamic client registration | ✅ Supported | Tokens refresh automatically. |
 | Attach scope: ref-thread agents | ✅ Supported | |
 | Attach scope: other harnesses (Cursor, Devin, Warp OZ) | ❌ Not supported | Those harnesses manage their own MCP configs today. |
-| Sharing scope: team-shared servers | ❌ Not supported | Configs are user-scoped only, like Linear/Asana. |
+| Sharing scope: team-shared servers | ✅ Supported | Publish a server's name and address to your team. Each person signs in for themselves. |
 
 <GetHelp/>
