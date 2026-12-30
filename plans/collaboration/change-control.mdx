@@ -15,7 +15,7 @@ It has two parts:
 1. **Link a PR to a plan.** PRs that agents open from a plan are linked automatically. You can also paste the plan link into the PR description.
 2. **Ref checks the PR against its plan.** `Ref: plan approved` shows whether the plan is approved. `Ref: plan conformance` shows whether each changed file is in the plan. Both update on every push.
 3. **Plan approvals are forwarded to the PR.** When a teammate approves the plan with a [review](/plans/collaboration/reviews), Ref posts that approval on the PR from their GitHub account, if forwarding is on.
-4. **Ref records each merge,** and whether it had an approved plan. Find them in **Settings > Change control**, or [get Slack alerts](#set-it-up) when something merges without one.
+4. **Ref records each merge,** and whether it had an approved plan. Find them in **Settings > GitHub > Change control**, or [get Slack alerts](#set-it-up) when something merges without one.
 
 If a PR changes files the plan doesn't cover, the `Ref: plan conformance` check lists them. Add those changes to the plan and get it approved again, or move them to another PR.
 
@@ -33,14 +33,14 @@ flowchart LR
 
 ## Set it up
 
-A team admin sets this up in **Settings > Change control**.
+A team admin sets this up in **Settings > GitHub > Change control**.
 
 1. **Add repositories.** Install the Ref GitHub App on your GitHub organization, then pick your repositories. The App posts the checks. An org owner may need to approve it.
 2. **Record every merge.** This starts when you add a repository.
 3. **Forward plan approvals to GitHub.** Turn this on to post approvals on PRs.
 4. **Require an approved plan to merge.** Optional. Also mark `Ref: plan approved` as required in your GitHub ruleset.
 
-To get Slack alerts, [connect Slack](/plans/integrations/slack), then pick a channel under **Alerts** in **Settings > Change control**.
+To get Slack alerts, [connect Slack](/plans/integrations/slack), then pick a channel under **Alerts** in **Settings > GitHub > Change control**.
 
 Each teammate should connect GitHub in **Settings > GitHub**, so their approvals post from their own account.
 

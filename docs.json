@@ -94,7 +94,7 @@
                   }
                 ]
               },
-              "plans/integrations/behaviors",
+              "plans/integrations/rules",
               "plans/collaboration/change-control"
             ]
           },
@@ -329,6 +329,7 @@
     { "source": "/plans/beta", "destination": "/plans/getting-started/intro" },
     { "source": "/plans/getting-started/quick-start", "destination": "/plans/getting-started/your-first-plan" },
     { "source": "/plans/getting-started/get-started", "destination": "/plans/getting-started/your-first-plan" },
-    { "source": "/plans/integrations/conductor-cloud", "destination": "/plans/comparison/migrating-from-conductor" }
+    { "source": "/plans/integrations/conductor-cloud", "destination": "/plans/comparison/migrating-from-conductor" },
+    { "source": "/plans/integrations/behaviors", "destination": "/plans/integrations/rules" }
   ]
 }
