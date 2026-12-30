@@ -51,6 +51,17 @@ Skip pairing if you'd rather not keep a machine online for agents: launch [cloud
 
 For a Coder workspace, run `curl -fsSL https://api.plan.ref.tools/plugins/install/remote-agent | bash` inside the workspace instead. For an exe.dev box, follow the [exe.dev guide](/plans/integrations/exe-dev). On a team, admins can turn off **Hosted sandboxes** in **Settings → Sandboxes** so agents on the team's refs run only on machines the team controls.
 
+## Share a computer with your team
+
+A paired machine is only ever yours, because an agent runs as the account that paired the machine, with that account's files and logins. Your team has two ways to work together:
+
+- **Use a team sandbox image for most work.** Each agent starts in its own [sandbox](/plans/integrations/sandboxes), with your team's repos and setup already in place.
+- **Give each person their own account on a Linux computer.** Create the accounts without admin rights. Each person then logs in to their own account and [pairs it](#pair-a-machine) with their own Ref account.
+
+With separate accounts on Linux, each person sees only their own machine in Ref, and everyone's agents can run at the same time. Ref keeps its own folder, including your Ref key, closed to the other accounts. Your other files follow the computer's permissions, so keep home folders private. Anyone with admin rights on the computer can read everything on it.
+
+Run `ref launch status` in each account. If it says **Session linger: off**, that person's agents stop when they log out. An admin can fix that with `sudo loginctl enable-linger <username>`.
+
 ## Sample prompts
 
 - "Launch the next task on my laptop with Codex."
@@ -84,7 +95,7 @@ Only through Bridge: Turn on **Run commands from agents** on the machine's page 
 
 ### Can teammates launch on my machine?
 
-No. Only you can see and launch agents on your machines.
+No. Only you can see and launch agents on your machines. To run agents for several people on one computer, see [Share a computer with your team](#share-a-computer-with-your-team).
 
 Next: [exe.dev](/plans/integrations/exe-dev) sets up a cloud machine that keeps running when your laptop is closed.
 
