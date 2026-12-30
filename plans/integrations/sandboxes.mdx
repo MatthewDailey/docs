@@ -64,7 +64,7 @@ Select **Add an image** at the end of the list.
 | **Repos** | The repositories cloned into the sandbox. |
 | **Setup steps** | Shell lines that run once when the image builds, as `ubuntu` at `/workspace`, after each repo's own setup. Your secrets aren't available while the image builds. |
 | **Start command** | Runs in the background from the first repo's folder each time a sandbox starts or wakes, with the image's secrets. Output goes to `~/.ref/start-command.log`. |
-| **Secrets** | Secrets you saved in **Settings → Secrets**, picked per image and set as environment variables at launch. A value is never shown again once saved. |
+| **Secrets** | Secrets you saved in **Settings → Secrets**, picked per image and set as environment variables at launch. A value is never shown again once saved. A team admin can publish one of their own secrets to the team: open it and pick **Team** under **Who can use it**. The team gets its own copy, so changing one doesn't change the other. |
 | **Web access** | **Off** reaches GitHub, Claude and Ref only. **Allowed domains** adds the domains you list, up to 50, and a **Package registries** switch for npm, PyPI and Ubuntu packages, download only. **Open web** reaches any site. |
 | **Machine size** | Small (2 vCPU, 4 GB), Standard (4 vCPU, 8 GB) or Large (8 vCPU, 16 GB). A launch can still pick another. |
 | **Ports** | Up to 15 named ports, each with its own URL and an optional **Require Ref sign-in**. |
