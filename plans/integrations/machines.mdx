@@ -9,7 +9,7 @@ import GetHelp from '/snippets/get-help.mdx';
 
 Pairing a laptop or a cloud machine allows you to launch and manage agents on that machine from Ref. Once paired, Ref will run Claude Code, Codex, OpenCode, Cursor CLI or Antigravity CLI under the logins and config already on your machines.
 
-You manage paired machines in **Settings → Machines**. Below your own machines, the same tab holds a **Sandboxes** section for [sandboxes](/plans/integrations/sandboxes), the cloud machines Ref hosts, and a **Secrets** row that opens the secrets your sandbox images use.
+You manage paired machines in **Settings → Machines**. [Sandboxes](/plans/integrations/sandboxes), the cloud machines Ref hosts, are in **Settings → Sandboxes**, and the secrets their images use are in **Settings → Secrets**.
 
 <Frame caption="Settings → Machines, in the Settings window">
   <img src="/plans/integrations/images/machines-settings-list.png" alt="The Settings window open on Machines, with the settings sidebar on the left, an online laptop named dev-mbp, an offline machine named studio-mini, and options to add a laptop, server or exe.dev box." />
@@ -49,7 +49,7 @@ Skip pairing if you'd rather not keep a machine online for agents: launch [cloud
   <img src="/plans/integrations/images/machines-launch-dialog.png" alt="The Launch on a laptop dialog with the machine dev-mbp, the agent Claude Code and the folder ref picked, and a Launch on dev-mbp button." style={{ maxWidth: '380px' }} />
 </Frame>
 
-For a Coder workspace, run `curl -fsSL https://api.plan.ref.tools/plugins/install/remote-agent | bash` inside the workspace instead. For an exe.dev box, follow the [exe.dev guide](/plans/integrations/exe-dev). On a team, admins can turn off **Hosted sandboxes** in **Settings → Admin** so agents on the team's refs run only on machines the team controls.
+For a Coder workspace, run `curl -fsSL https://api.plan.ref.tools/plugins/install/remote-agent | bash` inside the workspace instead. For an exe.dev box, follow the [exe.dev guide](/plans/integrations/exe-dev). On a team, admins can turn off **Hosted sandboxes** in **Settings → Sandboxes** so agents on the team's refs run only on machines the team controls.
 
 ## Sample prompts
 
