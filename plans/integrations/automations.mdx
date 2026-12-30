@@ -55,7 +55,7 @@ To check that it worked, look for the new automation in the list. After its firs
 
 A GitHub trigger starts an automation when an event happens in a repository.
 
-1. Open **Settings → Integrations → GitHub**. Under **GitHub App installation**, select **Add an account** and install Ref's GitHub App on the account that owns the repository.
+1. Open **Settings → GitHub**. Under **GitHub App installation**, select **Add an account** and install Ref's GitHub App on the account that owns the repository.
 2. Ref makes a trigger for that account. It shows under **Automations** on the GitHub page as **Installed, no events yet**, and as **Configured** once the first event arrives.
 3. In the **Add** form, set **Runs on** to **Trigger** and pick that account's trigger.
 4. Pick the **Repository**, from the repositories the app covers on that account.
@@ -64,13 +64,13 @@ A GitHub trigger starts an automation when an event happens in a repository.
 
 **Only from people with write access** is on by default when you pick issue or comment events. With it on, only owners, members and collaborators can start the automation with those events. Turning it off lets anyone who can comment start it. It applies to every event you picked, so events with no author, like checks and pushes, never match while it's on.
 
-If the account's trigger reads **Not receiving events**, open it in **Settings → Integrations → GitHub**. **Review in GitHub** opens the app's installation there, and **Install again** appears if the app was uninstalled.
+If the account's trigger reads **Not receiving events**, open it in **Settings → GitHub**. **Review in GitHub** opens the app's installation there, and **Install again** appears if the app was uninstalled.
 
 ## Start an automation from Datadog
 
 A Datadog trigger starts an automation when a Datadog monitor alerts. A team admin sets it up once for the team.
 
-1. Open **Settings → Integrations → Datadog**. Under **Keys**, pick your **Datadog site**.
+1. Open **Settings → MCP → Datadog**. Under **Keys**, pick your **Datadog site**.
 2. Save a Datadog **API key** and an **Application key**. Make the application key on a Datadog service account, so it outlasts any one person. It needs Monitors Read and Write, Monitor Notification Rules Write, Create Webhooks, Integrations Read and Events Read.
 3. Under **Alerts**, name the trigger and select **Set up**. Ref makes the trigger, a Datadog webhook that holds its secret, a rule that sends every monitor alert to it, and a test alert.
 4. Wait for the test alert, which takes a minute or two. The row reads **Configured** once alerts arrive.
@@ -114,7 +114,7 @@ The agent in **Ask an agent** asks you the questions above. You can also start w
 
 **How do I change what an automation does?** Open it from its row on the Automations page and edit its instructions.
 
-**The trigger list says "No triggers yet". What do I do?** Install Ref's GitHub App in **Settings → Integrations → GitHub**, set up Datadog in **Settings → Integrations → Datadog**, or make one with `ref trigger create`.
+**The trigger list says "No triggers yet". What do I do?** Install Ref's GitHub App in **Settings → GitHub**, set up Datadog in **Settings → MCP → Datadog**, or make one with `ref trigger create`.
 
 **Which agent runs my automation?** The one you pick under **Runs with**. Left on **Default routing**, it uses the harness and image set on the **Default** row in Settings → Harnesses.
 
