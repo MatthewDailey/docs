@@ -59,6 +59,12 @@ Skills cover the same ground the agent needs for everyday plan work: structuring
 
 Some skills are primarily loaded by the system during [multi-agent orchestration](/plans/workflows/multi-agent), but you can ask the agent to load them directly too. They cover the orchestrator role (launching agents, coordinating via messaging, updating the plan after merges), the implementer role (focus on code, message the parent with the PR URL when done, don't update the plan), and the reviewer role (using `ReadPR`, `ReviewPR`, and `MergePR` to review diffs, approve, and report back).
 
+## Ask your agent to change your settings
+
+Your agent can change your own notifications, how refs open, your default agent and ref length limits. Ask in plain words, such as "stop emailing me about reviews". It tells you what the setting was and what it is now.
+
+Ask "what settings have you changed?" to see recent changes, or ask it to undo one. It can't use this to change your team's settings or make your new refs open to your team. Do those in **Settings**.
+
 ## Install the MCP server in all your agents
 
 For the best results, install the Ref Plans MCP server in every coding agent you use — Cursor, Claude Code, Devin, and any others. This ensures:
