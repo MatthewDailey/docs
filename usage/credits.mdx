@@ -1,24 +1,30 @@
 ---
 title: "Credits"
-description: "How credits work across Ref Context and Ref Plans."
+description: "What uses credits, and what's free."
 ---
 
-Credits are the shared currency across both Ref products. The same credit pool is used for documentation search (Ref Context) and AI generation in the plan editor (Ref Plans).
+Credits pay for our models in Ref Plans. Doc and web lookups with Ref Context are free on every plan.
 
-## Ref Context tool costs
+## Ref Context lookups
 
-| Endpoint | Credits |
-| --- | --- |
-| ref_search_documentation | 1 |
-| ref_read_url | 1 |
+Lookups cost 0 credits, and they work even when you have no credits left. Each person can make up to 10,000 lookups a day, across all of their API keys and teams.
+
+| What you do | Credits | Counts toward the daily limit as |
+| --- | --- | --- |
+| Search docs (`ref_search_documentation`) | Free | 1 lookup |
+| Read a page (`ref_read_url`) | Free | 1 lookup |
+| Search the web | Free | 2 lookups |
+| Add a website | Free | 10 lookups |
+
+If you reach the limit, lookups stop until it resets at midnight UTC. The message tells you how long that is.
 
 ## Ref Plans credit usage
 
-Credits are consumed when you use AI generation in the Ref Plans editor — for example, asking the agent to research your codebase, structure a plan, or refine tasks.
+Credits are consumed when you use our models in the Ref Plans editor — for example, asking the agent to research your codebase, structure a plan, or refine tasks.
 
 ## Viewing your usage
 
-For users and teams you can view your usage at [ref.tools/activity](https://ref.tools/activity).
+For users and teams you can view your usage at [ref.tools/activity](https://ref.tools/activity). Free lookups are listed there at 0 credits.
 
 ## How to get credits
 
