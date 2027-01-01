@@ -82,7 +82,6 @@
                   "plans/integrations/github",
                   "plans/integrations/linear",
                   "plans/integrations/slack",
-                  "plans/integrations/asana",
                   "plans/integrations/custom-mcp",
                   "plans/integrations/custom-launchers",
                   "plans/integrations/exe-dev",
@@ -289,6 +288,7 @@
     }
   },
   "redirects": [
+    { "source": "/plans/integrations/asana", "destination": "/plans/integrations/overview" },
     { "source": "/getting-started/intro", "destination": "/context/getting-started/intro" },
     { "source": "/getting-started/quick-start", "destination": "/context/getting-started/quick-start" },
     { "source": "/getting-started/best-practices", "destination": "/context/getting-started/best-practices" },
